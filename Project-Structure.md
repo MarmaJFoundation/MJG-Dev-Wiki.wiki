@@ -113,3 +113,60 @@ Key Components
         * Audio Integration: Manages in-game sounds and music.
         * Plugins: Enhances audio experience with additional sound effects and features.
         * Input and Output Devices: Supports various input devices (keyboard, mouse) and output devices (speakers, headphones).
+
+Game-Specific Implementations
+Pet Management
+
+    Breeding Mechanics: Smart contracts handle the breeding of pets, ensuring genetic inheritance and rarity.
+    Battle System: Unity WebGL provides the interface for interactive pet battles, with outcomes influenced by pet attributes and player strategies.
+    Marketplace Integration: A decentralized marketplace allows players to trade pets, with data securely stored in DigitalOcean Spaces.
+
+# Chain TeamFight Tactics Project Structure
+
+Chain TeamFight Tactics is a blockchain-based strategic auto-battler game where players draft and deploy teams of champions to battle against opponents. The game leverages technologies like GitHub, Unity WebGL, wallet selectors, DigitalOcean Spaces, pixel art, and Unity's sound engine and plugins to create an immersive and secure gaming experience.
+Key Components
+
+    GitHub:
+        Source Code Management: Version control and collaborative development.
+        CI/CD: Automated build, testing, and deployment processes.
+        Issue Tracking: Management of bugs, feature requests, and project tasks.
+
+    Unity WebGL:
+        Game Engine: Provides high-performance rendering and cross-platform compatibility.
+        Web Deployment: Runs the game directly in web browsers for easy access.
+        Interactive Graphics: Handles 3D graphics and complex game logic.
+
+    Wallet Selectors:
+        Blockchain Integration: Allows players to connect their cryptocurrency wallets.
+        Transactions: Facilitates secure in-game transactions and asset management.
+        Authentication: Ensures player identity verification and asset ownership.
+
+    DigitalOcean Spaces:
+        File Storage: Scalable object storage for game assets, user data, and backups.
+        CDN: Ensures fast and reliable delivery of game assets globally.
+        Data Backups: Regular backups to ensure data integrity and availability.
+
+    Pixel Art:
+        Visual Style: Provides a retro, nostalgic look and feel to the game.
+        Assets: Characters, environments, and items are designed using pixel art techniques.
+
+    Unity's Sound Engine and Plugins:
+        Audio Integration: Manages in-game sounds and music.
+        Plugins: Enhances audio experience with additional sound effects and features.
+        Input and Output Devices: Supports various input devices (keyboard, mouse) and output devices (speakers, headphones).
+
+Game-Specific Implementations
+Champion Drafting and Team Composition
+
+    Drafting Mechanics: Smart contracts handle the drafting of champions, ensuring fair and balanced team compositions.
+    Team Strategies: Unity WebGL provides the interface for players to strategize and deploy their teams.
+
+Auto-Battler System
+
+    Automated Battles: The game engine simulates battles based on team composition and strategies.
+    Visual Effects: Pixel art and Unity’s rendering capabilities create engaging battle animations.
+
+Ranked Matches and Leaderboards
+
+    Matchmaking: Backend logic and smart contracts manage player matchmaking and ranking systems.
+    Leaderboards: Displays player rankings and achievements, encouraging competition.
