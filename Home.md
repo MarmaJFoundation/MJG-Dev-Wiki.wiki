@@ -13,7 +13,7 @@ Our second game PixelPets is an NFT (Non-Fungible Token) game centered around pe
 
 Our 3rd Game Chain Team Tactics is an NFT-based PvP battle simulator where players collect a minimum of 6 units to engage in strategic combat against other players. Battles are structured as best-of-three matches, with the starting player alternating each round. The game genre blends elements of strategy and competitive gaming, appealing to enthusiasts of both NFT collectibles and tactical gameplay. Its target audience includes competitive gamers looking for strategic challenges and NFT collectors interested in staking PXT tokens to increase the stakes and rewards in future versions post-beta.
 
-*insert pic of game here*
+![CTT](https://i.postimg.cc/85jRkfyK/CTT.png)
 
 The purpose of this wiki and documentation is to provide clarity and guidance to new developers interested in contributing to Marmaj Gaming. By outlining roles and responsibilities, this document aims to:
 
