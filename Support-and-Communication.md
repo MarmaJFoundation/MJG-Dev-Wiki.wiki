@@ -58,7 +58,8 @@ MarmaJ Gaming’s use of Telegram and X/Twitter as preferred communication chann
 **Blockchain Operations:**
 
 1. **Support Tools:**
-   - 
+   - - **Near Documentations:** Website for Near smart contracts.
+     - [NearDocs](https://docs.near.org/tutorials/welcome)
 
 2. **Tutorial Links:**
    - **CryptoZombies:** Interactive coding school for Ethereum smart contracts.
