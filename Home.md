@@ -1,6 +1,6 @@
 Welcome to the MJG-Dev-Wiki! 🚀 We're thrilled to have you join our community of developers dedicated to pushing the boundaries of gaming innovation at Marmaj Gaming. This wiki is your go-to resource for all things development-related, from coding standards to project workflows and beyond. Dive in, explore, and let's create some incredible gaming experiences together! If you have any questions or need assistance, don't hesitate to reach out. Happy coding!
 
-![Marmaj Logo](https://ibb.co/2sZt6Zz)
+![Marmaj Logo](https://i.postimg.cc/SSvjFvcf/Marma-J-Logo.jpg)
 Introduction
 
 Our main game Cryptoheroes is a blockchain-based RPG focused on PvE activities such as looting, trading, forging items, and battling bosses alongside friends to earn PXT tokens. The game belongs to the decentralized gaming genre, appealing primarily to blockchain enthusiasts and RPG fans interested in exploring virtual economies and earning cryptocurrency rewards. The main objectives for players include exploring dungeons, acquiring valuable items through looting and trading, crafting powerful gear through forging, and collaborating with friends to conquer challenging bosses for rewards in PXT tokens.
