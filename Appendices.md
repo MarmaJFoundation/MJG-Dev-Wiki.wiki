@@ -78,10 +78,7 @@
 4. **Development Tools:**
    - Unity Hub
    - Visual Studio Code
-   - MetaMask
-   - Hardhat
-   - Truffle Suite
-   - Infura
+   - Near Protocol
    - TypeScript Playground
    - ts-node
 
