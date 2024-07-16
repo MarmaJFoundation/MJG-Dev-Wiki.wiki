@@ -5,11 +5,11 @@ Introduction
 
 Our main game Cryptoheroes is a blockchain-based RPG focused on PvE activities such as looting, trading, forging items, and battling bosses alongside friends to earn PXT tokens. The game belongs to the decentralized gaming genre, appealing primarily to blockchain enthusiasts and RPG fans interested in exploring virtual economies and earning cryptocurrency rewards. The main objectives for players include exploring dungeons, acquiring valuable items through looting and trading, crafting powerful gear through forging, and collaborating with friends to conquer challenging bosses for rewards in PXT tokens.
 
-*insert pic of game here*
+![CryptoHeroes](https://i.postimg.cc/nVqxRR2z/cryptoheroes.png)
 
 Our second game PixelPets is an NFT (Non-Fungible Token) game centered around pet trading and battling. Each NFT token represents one of 60 unique pet types, categorized by rarity (common, rare, epic, or legendary), influencing their strength alongside stats like quality and level. The game falls within the collectible and strategy genres, appealing to collectors, gamers, and NFT enthusiasts intrigued by virtual pet ownership and competition. Players' main objectives include collecting rare pets through trading, raising their pets' stats through gameplay, and engaging in strategic battles to demonstrate their pets' prowess and earn rewards within the game's ecosystem.
 
-*insert pic of game here*
+![PixelPets](https://i.postimg.cc/gJYVCBRW/pixelpets.png)
 
 Our 3rd Game Chain Team Tactics is an NFT-based PvP battle simulator where players collect a minimum of 6 units to engage in strategic combat against other players. Battles are structured as best-of-three matches, with the starting player alternating each round. The game genre blends elements of strategy and competitive gaming, appealing to enthusiasts of both NFT collectibles and tactical gameplay. Its target audience includes competitive gamers looking for strategic challenges and NFT collectors interested in staking PXT tokens to increase the stakes and rewards in future versions post-beta.
 
