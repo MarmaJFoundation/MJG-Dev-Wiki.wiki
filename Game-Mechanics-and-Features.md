@@ -68,101 +68,101 @@ Players in Crypto Heroes team up to defeat bosses in epic fights, compete for we
 
 # Game Mechanics and Features - Pixel Pets
 
-Key Features:
+## Key Features:
 
-   Pet Types and Rarity:
-        Pet Types: There are 60 different pet types in the game.
-        Rarity Levels: Pets are categorized into four rarity types: common, rare, epic, and legendary.
-        Attributes: Each pet has attributes like strength, quality, and level, influenced by its rarity.
+   1. Pet Types and Rarity:
+        * Pet Types: There are 60 different pet types in the game.
+        * Rarity Levels: Pets are categorized into four rarity types: common, rare, epic, and legendary.
+        * Attributes: Each pet has attributes like strength, quality, and level, influenced by its rarity.
 
-   Collect to Earn:
-        Pet Marketplace: Players can buy and sell pets on the marketplace.
-        Trading: The marketplace allows for dynamic trading based on supply and demand.
-        Value Appreciation: Rarer and higher-level pets have higher market value.
+   2. Collect to Earn:
+        * Pet Marketplace: Players can buy and sell pets on the marketplace.
+        * Trading: The marketplace allows for dynamic trading based on supply and demand.
+        * Value Appreciation: Rarer and higher-level pets have higher market value.
 
-   Compete to Earn:
-        Tournaments: Weekly tournaments last for a few days where players compete with their pets.
-        Prize Pools: The best players are rewarded from a prize pool.
-        Leaderboard: Players are ranked based on their performance in battles during tournaments.
+   3. Compete to Earn:
+        * Tournaments: Weekly tournaments last for a few days where players compete with their pets.
+        * Prize Pools: The best players are rewarded from a prize pool.
+        * Leaderboard: Players are ranked based on their performance in battles during tournaments.
 
-Game Mechanics:
+## Game Mechanics:
 
-   Pet Acquisition:
-        Purchasing: Players can purchase pets from the marketplace.
-        Breeding (if applicable): Players can breed pets to create new ones, potentially with unique attributes.
+   1. Pet Acquisition:
+        * Purchasing: Players can purchase pets from the marketplace.
+        * Breeding (if applicable): Players can breed pets to create new ones, potentially with unique attributes.
 
-   Pet Attributes:
-        Strength: Determines the pet's effectiveness in battles.
-        Quality: Affects overall performance and potential for improvement.
-        Level: Pets can be leveled up through battles and training, increasing their stats.
+   2. Pet Attributes:
+        * Strength: Determines the pet's effectiveness in battles.
+        * Quality: Affects overall performance and potential for improvement.
+        * Level: Pets can be leveled up through battles and training, increasing their stats.
 
-   Battles:
-        Battle System: Turn-based combat where pets use their attributes to defeat opponents.
-        Strategy: Players choose which pets to use and their actions during battles.
-        Winning Rewards: Victories in battles contribute to rankings and potential rewards.
+   3. Battles:
+        * Battle System: Turn-based combat where pets use their attributes to defeat opponents.
+        * Strategy: Players choose which pets to use and their actions during battles.
+        * Winning Rewards: Victories in battles contribute to rankings and potential rewards.
 
-   Marketplace:
-        Trading Mechanism: Players list pets for sale, setting their own prices.
-        Transaction Fees: A small fee is charged per transaction to maintain the marketplace economy.
-        Search and Filter: Players can search for specific pets and filter by attributes, rarity, etc.
+   4. Marketplace:
+        * Trading Mechanism: Players list pets for sale, setting their own prices.
+        * Transaction Fees: A small fee is charged per transaction to maintain the marketplace economy.
+        * Search and Filter: Players can search for specific pets and filter by attributes, rarity, etc.
 
-   Tournaments:
-        Entry Requirements: Players register for tournaments, possibly with entry fees or specific qualifications.
-        Competition: Players battle each other over several days.
-        Ranking and Rewards: Players are ranked based on their battle performance, with the top players receiving rewards from the prize pool.
+   5. Tournaments:
+        * Entry Requirements: Players register for tournaments, possibly with entry fees or specific qualifications.
+        * Competition: Players battle each other over several days.
+        * Ranking and Rewards: Players are ranked based on their battle performance, with the top players receiving rewards from the prize pool.
 
-Earning Opportunities:
+## Earning Opportunities:
 
-   Collect to Earn:
-        Marketplace Trading: Earn by buying and selling pets on the marketplace.
-        Value Increase: Rarer pets and those with higher levels can be sold for higher prices.
+   1. Collect to Earn:
+        * Marketplace Trading: Earn by buying and selling pets on the marketplace.
+        * Value Increase: Rarer pets and those with higher levels can be sold for higher prices.
 
-   Compete to Earn:
-        Tournaments: Participate in weekly tournaments to compete for a share of the prize pool.
-        Winning Battles: Earn rewards and improve rankings by winning battles.
+   2. Compete to Earn:
+        * Tournaments: Participate in weekly tournaments to compete for a share of the prize pool.
+        * Winning Battles: Earn rewards and improve rankings by winning battles.
 
 # Game Mechanics and Features - Chain TeamFight Tactics
 
-Key Features:
+## Key Features:
 
-   Unit Collection:
-        Minimum Requirement: Players need to collect at least 6 units to start battling.
-        Unit Types: Various units with unique abilities and stats, each represented as an NFT.
-        Rarity Levels: Units come in different rarities (common, rare, epic, legendary) affecting their power and abilities.
+   1. Unit Collection:
+        * Minimum Requirement: Players need to collect at least 6 units to start battling.
+        * Unit Types: Various units with unique abilities and stats, each represented as an NFT.
+        * Rarity Levels: Units come in different rarities (common, rare, epic, legendary) affecting their power and abilities.
 
-   PvP Battles:
-        Best-of-Three Matches: Each battle consists of three rounds, and the player who wins two out of three rounds wins the match.
-        Alternating Starts: The starting player alternates each round to ensure fairness.
-        Strategic Gameplay: Players must strategize and adapt their tactics each round to outsmart their opponent.
+   2. PvP Battles:
+        * Best-of-Three Matches: Each battle consists of three rounds, and the player who wins two out of three rounds wins the match.
+        * Alternating Starts: The starting player alternates each round to ensure fairness.
+        * Strategic Gameplay: Players must strategize and adapt their tactics each round to outsmart their opponent.
 
-   PXT Staking:
-        Staking Mechanism: Players can stake PXT tokens before battles (feature enabled after beta).
-        Winning Stakes: The winner of the match takes the staked PXT tokens.
-        Risk and Reward: Staking adds an additional layer of excitement and risk to the battles.
+   3. PXT Staking:
+        * Staking Mechanism: Players can stake PXT tokens before battles (feature enabled after beta).
+        * Winning Stakes: The winner of the match takes the staked PXT tokens.
+        * Risk and Reward: Staking adds an additional layer of excitement and risk to the battles.
 
-Game Mechanics:
+## Game Mechanics:
 
-   Unit Acquisition:
-        Purchasing: Units can be purchased from the in-game marketplace.
-        Breeding/Fusion (if applicable): Players can combine units to create new ones with unique attributes.
-        Trading: Units can be bought and sold between players.
+   1. Unit Acquisition:
+        * Purchasing: Units can be purchased from the in-game marketplace.
+        * Breeding/Fusion (if applicable): Players can combine units to create new ones with unique attributes.
+        * Trading: Units can be bought and sold between players.
 
-   Unit Attributes:
-        Stats: Units have various stats such as attack, defense, health, and speed.
-        Abilities: Each unit has unique abilities that can be used in battle.
-        Leveling Up: Units can be leveled up through battles, improving their stats and abilities.
+   2. Unit Attributes:
+        * Stats: Units have various stats such as attack, defense, health, and speed.
+        * Abilities: Each unit has unique abilities that can be used in battle.
+        * Leveling Up: Units can be leveled up through battles, improving their stats and abilities.
 
-   Battle System:
-        Formation: Players set up their units in a formation before the battle begins.
-        Turn-Based Combat: Battles are turn-based, with each player taking turns to attack or use abilities.
-        Round Mechanics: Each battle round is independent, and players can adjust their strategy between rounds.
+   3. Battle System:
+        * Formation: Players set up their units in a formation before the battle begins.
+        * Turn-Based Combat: Battles are turn-based, with each player taking turns to attack or use abilities.
+        * Round Mechanics: Each battle round is independent, and players can adjust their strategy between rounds.
 
-   Marketplace:
-        Unit Trading: Players can list units for sale or purchase units from other players.
-        Dynamic Pricing: Prices are determined by the market demand and rarity of the units.
-        Transaction Fees: A small fee is charged for each transaction on the marketplace.
+   4. Marketplace:
+        * Unit Trading: Players can list units for sale or purchase units from other players.
+        * Dynamic Pricing: Prices are determined by the market demand and rarity of the units.
+        * Transaction Fees: A small fee is charged for each transaction on the marketplace.
 
-   PXT Staking Mechanics:
-        Staking Setup: Players agree on the amount of PXT to stake before starting a match.
-        Match Outcome: The winner of the match receives the total staked PXT from both players.
-        Security Measures: Smart contracts ensure fair and secure handling of staked tokens.
+   5. PXT Staking Mechanics:
+        * Staking Setup: Players agree on the amount of PXT to stake before starting a match.
+        * Match Outcome: The winner of the match receives the total staked PXT from both players.
+        * Security Measures: Smart contracts ensure fair and secure handling of staked tokens.
